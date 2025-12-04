@@ -1,0 +1,14 @@
+name: Welcome
+
+on:
+  pull_request:
+    types: [opened]
+
+permissions: write-all
+
+jobs:
+  welcome:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Mensaje de bienvenida
+        run: echo "Hola! Gracias por tu Pull Request 🚀"
